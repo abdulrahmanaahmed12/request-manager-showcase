@@ -10,6 +10,7 @@ A private tool for a one-person service business. Paste a client's message, in A
 
 All names and numbers in the screenshots are sample data.
 
+![The n8n workflow](screenshots/n8n-workflow.png)
 ![Dashboard](screenshots/dashboard.png)
 ![A request read from an Arabic message](screenshots/request.png)
 ![Requests](screenshots/requests.png)
