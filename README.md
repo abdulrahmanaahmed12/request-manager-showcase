@@ -1,0 +1,20 @@
+# My Request Manager
+
+A private tool for a one-person service business. Paste a client's message, in Arabic or English, and it reads the service and the requested time, prices it, drafts a reply you send yourself, and keeps track of who paid what.
+
+- Requests with clear next steps, suggested meeting times and no double booking
+- Quotes, invoices and receipts
+- Income, expenses, balances and a monthly report
+- English and Arabic, desktop and phone
+- Two versions: an n8n workflow that runs on your own computer, and a single-owner web app (Cloudflare Workers, D1, Google sign-in) tested locally, not deployed
+
+All names and numbers in the screenshots are sample data.
+
+![Dashboard](screenshots/dashboard.png)
+![A request read from an Arabic message](screenshots/request.png)
+![Requests](screenshots/requests.png)
+![Expenses](screenshots/expenses.png)
+![Invoice](screenshots/invoice.png)
+![Sign in](screenshots/sign-in.png)
+
+<img src="screenshots/phone-arabic.png" width="390" alt="Arabic on a phone">
