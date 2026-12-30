@@ -20,3 +20,7 @@ All names and numbers in the screenshots are sample data.
 ![Sign in](screenshots/sign-in.png)
 
 <img src="screenshots/phone-arabic.png" width="390" alt="Arabic on a phone">
+
+## Screens in both languages
+
+`screenshots/site/` holds the same screens in Arabic (`-ar`) and English (`-en`); the workflow image is shared.
