@@ -6,6 +6,7 @@ A private tool for a one-person service business. Paste a client's message, in A
 - Requests with clear next steps, suggested meeting times and no double booking
 - Quotes, invoices and receipts in Arabic or English, editable before sending, shared as PDF, WhatsApp or email
 - Income, expenses, repeating payments with reminders, balances and a monthly report
+- Reminders for unpaid invoices and for tomorrow's appointment, a statement per customer, what a service was quoted before, and a Sunday money summary
 - English and Arabic, desktop and phone
 - Two versions: an n8n workflow that runs on your own computer, and a single-owner web app (Cloudflare Workers, D1, Google sign-in) that runs privately for its owner; there is no public demo
 
