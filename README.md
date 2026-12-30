@@ -1,4 +1,4 @@
-# My Request Manager
+# TalBook
 
 A private tool for a one-person service business. Paste a client's message, in Arabic or English, and it reads the service and the requested time, prices it, drafts a reply you send yourself, and keeps track of who paid what.
 
@@ -11,6 +11,7 @@ A private tool for a one-person service business. Paste a client's message, in A
 All names and numbers in the screenshots are sample data.
 
 ![The n8n workflow](screenshots/n8n-workflow.png)
+![The n8n version on your own computer](screenshots/n8n-today.png)
 ![Dashboard](screenshots/dashboard.png)
 ![A request read from an Arabic message](screenshots/request.png)
 ![Requests](screenshots/requests.png)
