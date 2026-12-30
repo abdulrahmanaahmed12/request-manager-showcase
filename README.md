@@ -2,6 +2,7 @@
 
 A private tool for a one-person service business. Paste a client's message, in Arabic or English, and it reads the service and the requested time, prices it, drafts a reply you send yourself, and keeps track of who paid what.
 
+- One tap pastes a copied message; what you typed is kept if the connection drops, and the name and any amount the client mentioned are picked up
 - Requests with clear next steps, suggested meeting times and no double booking
 - Quotes, invoices and receipts in Arabic or English, editable before sending, shared as PDF, WhatsApp or email
 - Income, expenses, repeating payments with reminders, balances and a monthly report
