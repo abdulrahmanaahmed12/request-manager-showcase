@@ -3,10 +3,10 @@
 A private tool for a one-person service business. Paste a client's message, in Arabic or English, and it reads the service and the requested time, prices it, drafts a reply you send yourself, and keeps track of who paid what.
 
 - Requests with clear next steps, suggested meeting times and no double booking
-- Quotes, invoices and receipts
-- Income, expenses, balances and a monthly report
+- Quotes, invoices and receipts in Arabic or English, editable before sending, shared as PDF, WhatsApp or email
+- Income, expenses, repeating payments with reminders, balances and a monthly report
 - English and Arabic, desktop and phone
-- Two versions: an n8n workflow that runs on your own computer, and a single-owner web app (Cloudflare Workers, D1, Google sign-in) tested locally, not deployed
+- Two versions: an n8n workflow that runs on your own computer, and a single-owner web app (Cloudflare Workers, D1, Google sign-in) that runs privately for its owner; there is no public demo
 
 All names and numbers in the screenshots are sample data.
 
@@ -17,6 +17,8 @@ All names and numbers in the screenshots are sample data.
 ![Requests](screenshots/requests.png)
 ![Expenses](screenshots/expenses.png)
 ![Invoice](screenshots/invoice.png)
+![Quote in Arabic](screenshots/quote.png)
+![Picking any time, with a clash warning](screenshots/pick-time.png)
 ![Sign in](screenshots/sign-in.png)
 
 <img src="screenshots/phone-arabic.png" width="390" alt="Arabic on a phone">

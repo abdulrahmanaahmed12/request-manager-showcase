@@ -28,7 +28,7 @@ Today in Arabic / اليوم بالعربي
 
 Arabic on a phone width / بالعربي على عرض التلفون
 
-## Online version, run locally (not deployed) / النسخة الأونلاين، مشغّلة محلياً (ما انتشرت)
+## Online version, run with sample data / النسخة الأونلاين، ببيانات تجريبية
 
 ![Sign-in screen](online-signin.png)
 
